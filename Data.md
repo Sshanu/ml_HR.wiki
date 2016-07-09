@@ -1,4 +1,4 @@
-# Data
+## Info
 We have used the data from <http://www.ee.surrey.ac.uk/CVSSP/demos/chars74k/>.
 But this data contains lot of bad images.
 
