@@ -10,8 +10,11 @@ But this data contains lot of bad images.
 * Images are in RGB
 
 ## Fullset
-`fullset = {  
-    data : DoubleTensor - size: 40134x20x20  
-    size : 40121  
-    label : DoubleTensor - size: 40134  
-}`
+```
+ fullset = {  
+     data : DoubleTensor - size: 40134x20x20  
+     size : 40121  
+     label : DoubleTensor - size: 40134  
+ }
+```
+
