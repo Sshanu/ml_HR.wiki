@@ -12,9 +12,9 @@ But this data contains lot of bad images.
 ## Fullset
 ```
  fullset = {  
-     data : DoubleTensor - size: 40134x20x20  
+     data : DoubleTensor - size: 40121x3x20x20  
      size : 40121  
-     label : DoubleTensor - size: 40134  
+     label : DoubleTensor - size: 40121  
  }
 ```
 
