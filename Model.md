@@ -26,6 +26,7 @@ module = nn.SpatialConvolution(nInputPlane, nOutputPlane, kW, kH)
 * `kW`: The kernel width of the convolution.
 * `kh`: The kernel height of the convolution.
 Filter used is of size `5x5`.
+
 ##[Spatial MaxPooling](https://github.com/torch/nn/blob/master/doc/convolution.md#nn.SpatialMaxPooling)
 ```
 module = nn.SpatialMaxPooling(kW, kH, dW, dH)
