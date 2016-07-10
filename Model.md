@@ -35,5 +35,6 @@ module = nn.SpatialMaxPooling(kW, kH, dW, dH)
 * `kh`: The kernel height of the convolution.
 * `dW`: The step of the convolution in the width dimension.
 * `dh`: The step of the convolution in the height dimension.
+
 ## [Relu](https://github.com/torch/nn/blob/master/doc/transfer.md#relu)
 `ReLU` is defined as`f(x) = max(0,x)`
