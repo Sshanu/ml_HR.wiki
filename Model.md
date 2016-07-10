@@ -1,1 +1,20 @@
-Model
+## Info
+Our model consists of 
+
+```
+model = nn.Sequential()
+model:add(nn.SpatialConvolution(3,6,5,5))
+model:add(nn.SpatialMaxPooling(2,2,2,2))
+model:add(nn.ReLU())
+model:add(nn.SpatialConvolution(6,16,5,5))
+model:add(nn.SpatialMaxPooling(2,2,2,2))
+model:add(nn.ReLU())
+model:add(nn.View(16*2*2))
+model:add(nn.Linear(16*2*2,120))
+model:add(nn.ReLU())
+model:add(nn.Linear(120,80))
+model:add(nn.ReLU())
+model:add(nn.Linear(80,36))
+model:add(nn.LogSoftMax())
+```
+We have train our model upto 50 iterations.
