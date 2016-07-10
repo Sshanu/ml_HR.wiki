@@ -21,7 +21,16 @@ model:add(nn.LogSoftMax())
 We have train our model upto 100 iterations.
 ## [Spatial Convolution](https://github.com/torch/nn/blob/master/doc/convolution.md#nn.SpatialConvolution)
 ```
-module = nn.SpatialConvolution(nInputPlane, nOutputPlane, kW, kH, [dW], [dH], [padW], [padH])
+module = nn.SpatialConvolution(nInputPlane, nOutputPlane, kW, kH)
 ```
-* `kW`: The kernel width of the convolution
-* `kW`: The kernel height of the convolution
+* `kW`: The kernel width of the convolution.
+* `kh`: The kernel height of the convolution.
+Filter used is of size `5x5`.
+##[Spatial MaxPooling](https://github.com/torch/nn/blob/master/doc/convolution.md#nn.SpatialMaxPooling)
+```
+module = nn.SpatialMaxPooling(kW, kH, dW, dH)
+```
+* `kW`: The kernel width of the convolution.
+* `kh`: The kernel height of the convolution.
+* `dW`: The step of the convolution in the width dimension.
+* `dh`: The step of the convolution in the height dimension.
