@@ -38,3 +38,6 @@ module = nn.SpatialMaxPooling(kW, kH, dW, dH)
 
 ## [Relu](https://github.com/torch/nn/blob/master/doc/transfer.md#relu)
 `ReLU` is defined as`f(x) = max(0,x)`
+
+##[LogSoftMax](https://github.com/torch/nn/blob/master/doc/transfer.md#logsoftmax)
+`LogSoftmax` is defined as `f_i(x) = log(1/a exp(x_i)), where a = sum_j exp(x_j)`.
