@@ -17,4 +17,11 @@ model:add(nn.ReLU())
 model:add(nn.Linear(80,36))
 model:add(nn.LogSoftMax())
 ```
-We have train our model upto 50 iterations.
+## Training
+We have train our model upto 100 iterations.
+## [Spatial Convolution](https://github.com/torch/nn/blob/master/doc/convolution.md#nn.SpatialConvolution)
+```
+module = nn.SpatialConvolution(nInputPlane, nOutputPlane, kW, kH, [dW], [dH], [padW], [padH])
+```
+* `kW`: The kernel width of the convolution
+* `kW`: The kernel height of the convolution
