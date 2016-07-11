@@ -54,5 +54,7 @@ model = nn.Linear(inputDimension, outputDimension)
 
 `Tanh` is defined as `f(x) = (exp(x)-exp(-x))/(exp(x)+exp(-x))`.
 
-*[nn.LogSoftMax()](https://github.com/torch/nn/blob/master/doc/transfer.md#logsoftmax)
-`LogSoftmax` is defined as `f_i(x) = log(1/a exp(x_i)), where a = sum_j exp(x_j)`.
+*[nn.LogSoftMax()
+## Criterions
+The classes nn Criterions are used to compute the gradient according of a given loss function given an input and a target.
+### 
