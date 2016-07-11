@@ -38,21 +38,21 @@ model:add(nn.Tanh())
 model:add(nn.Linear(700,36))
 model:add(nn.LogSoftMax())
 ```
-*[Sequential](https://github.com/torch/nn/blob/master/doc/containers.md#nn.Sequential)
+*[nn.Sequential()](https://github.com/torch/nn/blob/master/doc/containers.md#nn.Sequential)
 
 Sequential provides a means to plug layers together in a feed-forward fully connected manner.
 ```
 model = nn.Sequential()
 ```
-*[Linear](https://github.com/torch/nn/blob/master/doc/simple.md#nn.Linear)
+*[nn.Linear()](https://github.com/torch/nn/blob/master/doc/simple.md#nn.Linear)
 
 Applies a linear transformation to the incoming data, i.e. y = Ax + b.
 ```
 model = nn.Linear(inputDimension, outputDimension)
 ```
-*[Tanh](https://github.com/torch/nn/blob/master/doc/transfer.md#tanh)
+*[nn.Tanh()](https://github.com/torch/nn/blob/master/doc/transfer.md#tanh)
 
 `Tanh` is defined as `f(x) = (exp(x)-exp(-x))/(exp(x)+exp(-x))`.
 
-*[LogSoft Max](https://github.com/torch/nn/blob/master/doc/transfer.md#logsoftmax)
+*[nn.LogSoftMax()](https://github.com/torch/nn/blob/master/doc/transfer.md#logsoftmax)
 `LogSoftmax` is defined as `f_i(x) = log(1/a exp(x_i)), where a = sum_j exp(x_j)`.
