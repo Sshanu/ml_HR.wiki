@@ -57,4 +57,4 @@ model = nn.Linear(inputDimension, outputDimension)
 *[nn.LogSoftMax()
 ## Criterions
 The classes nn Criterions are used to compute the gradient according of a given loss function given an input and a target.
-### 
+### ClassNLLCriterion
