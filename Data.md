@@ -2,7 +2,7 @@
 We have used the data from <http://www.ee.surrey.ac.uk/CVSSP/demos/chars74k/>.
 But this data contains lot of bad images.
 
-*Corrected Data : `<https://drive.google.com/open?id=0B8bmgDbwE_77MVE2ejZrTEI2a0k>`*
+*Corrected Data : <https://drive.google.com/open?id=0B8bmgDbwE_77MVE2ejZrTEI2a0k>*
 
 ## Properties
 * This contains only Digits and Capital Alphabets
