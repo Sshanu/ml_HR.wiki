@@ -59,6 +59,8 @@ model = nn.Linear(inputDimension, outputDimension)
 
 ## [Criterions](http://rnduja.github.io/2015/10/05/deep_learning_with_torch_step_3_nn_criterions/)
 The classes nn Criterions are used to compute the gradient according of a given loss function given an input and a target.
+
 [ClassNLLCriterion](https://github.com/torch/nn/blob/master/doc/criterion.md#nn.ClassNLLCriterion)
 The negative log likelihood criterion.
+
 
