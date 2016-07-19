@@ -1,5 +1,5 @@
 ## Info
-
+Here we describe the neural network architecture used. The datasets used, the different layers used for our neural network and the overall architecture have been described in detail.
 
 ## Fullset
 ```
