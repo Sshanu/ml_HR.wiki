@@ -1,16 +1,16 @@
 ## Info
 [Prediction.ipynb](https://github.com/Sshanu/ml_HR/blob/master/Predction.ipynb) is used for making predictions for only characters. 
 ## Procedure
-* To load the already trained.
+* To load the already trained neural network.
 ```
 model=torch.load('model.net')
 ```
-* To load image of type jpg.
+* To load image of type .jpg
 ```
 original=image.load('a.jpg',3,'byte')
 scaled=image.scale(original,20,20):double()
 ```
-* Prediction Algo
+* Prediction Algorithm
 ```
 prediction = model:forward(scaled)
 confidences, indices = torch.sort(prediction, true)  
@@ -24,7 +24,7 @@ else
     print(string.char(beta))
 end
 ```
-* Displaying Image After passing through neural nets
+* Displaying image After passing through neural networks
 ```
 for i=1,6 do   
     filteroutput = model.modules[i].output
