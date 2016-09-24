@@ -5,3 +5,4 @@ Welcome to the ml_HR wiki!
 * [Model](https://github.com/Sshanu/ml_HR/wiki/Model)
 * [Prediction](https://github.com/Sshanu/ml_HR/wiki/Prediction)
 
+![](https://github.com/Sshanu/ml_HR/blob/gh-pages/predict.jpg)
