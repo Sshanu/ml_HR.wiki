@@ -17,6 +17,7 @@ model:add(nn.ReLU())
 model:add(nn.Linear(80,36))
 model:add(nn.LogSoftMax())
 ```
+![](https://github.com/Sshanu/ml_HR/blob/gh-pages/oUwMk.png)
 ## Training
 We have train our model upto 100 iterations.
 ## [Spatial Convolution](https://github.com/torch/nn/blob/master/doc/convolution.md#nn.SpatialConvolution)
