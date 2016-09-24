@@ -1,5 +1,6 @@
 ## Info
 [Prediction.ipynb](https://github.com/Sshanu/ml_HR/blob/master/Predction.ipynb) is used for making predictions for only characters. 
+![](https://github.com/Sshanu/ml_HR/blob/gh-pages/ml_HR.jpg)
 ## Procedure
 * To load the already trained neural network.
 ```
