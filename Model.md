@@ -28,7 +28,7 @@ module = nn.SpatialConvolution(nInputPlane, nOutputPlane, kW, kH)
 * `kh`: The kernel height of the convolution.
 Filter used is of size `5x5`.
 
-##[Spatial MaxPooling](https://github.com/torch/nn/blob/master/doc/convolution.md#nn.SpatialMaxPooling)
+## [Spatial MaxPooling](https://github.com/torch/nn/blob/master/doc/convolution.md#nn.SpatialMaxPooling)
 ```
 module = nn.SpatialMaxPooling(kW, kH, dW, dH)
 ```
@@ -40,5 +40,5 @@ module = nn.SpatialMaxPooling(kW, kH, dW, dH)
 ## [Relu](https://github.com/torch/nn/blob/master/doc/transfer.md#relu)
 `ReLU` is defined as`f(x) = max(0,x)`
 
-##[LogSoftMax](https://github.com/torch/nn/blob/master/doc/transfer.md#logsoftmax)
+## [LogSoftMax](https://github.com/torch/nn/blob/master/doc/transfer.md#logsoftmax)
 `LogSoftmax` is defined as `f_i(x) = log(1/a exp(x_i)), where a = sum_j exp(x_j)`.
